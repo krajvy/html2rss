@@ -2,5 +2,5 @@
 
 | Filename | Modified |
 | -------- | -------- |
-| kamenice-zpravodaj.xml | Sat Dec 12 2026 21:29:59 GMT+0000 (Coordinated Universal Time) |
-| robots.txt | Sat Dec 12 2026 21:29:57 GMT+0000 (Coordinated Universal Time) |
+| kamenice-zpravodaj.xml | Sun Dec 13 2026 20:51:18 GMT+0000 (Coordinated Universal Time) |
+| robots.txt | Sun Dec 13 2026 20:51:15 GMT+0000 (Coordinated Universal Time) |
