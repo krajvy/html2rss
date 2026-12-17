@@ -2,5 +2,6 @@
 
 | Filename | Modified |
 | -------- | -------- |
-| kamenice-zpravodaj.xml | Wed Dec 16 2026 16:39:14 GMT+0000 (Coordinated Universal Time) |
-| robots.txt | Wed Dec 16 2026 16:39:12 GMT+0000 (Coordinated Universal Time) |
+| robots.txt | Thu Dec 17 2026 12:18:29 GMT+0000 (Coordinated Universal Time) |
+| skolaseberov-blog.xml | Thu Dec 17 2026 12:18:30 GMT+0000 (Coordinated Universal Time) |
+| skolaseberov-patecnipozdrav.xml | Thu Dec 17 2026 12:18:30 GMT+0000 (Coordinated Universal Time) |
