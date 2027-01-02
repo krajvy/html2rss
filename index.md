@@ -2,7 +2,5 @@
 
 | Filename | Modified |
 | -------- | -------- |
-| kamenice-zpravodaj.xml | Fri Jan 01 2027 14:27:27 GMT+0000 (Coordinated Universal Time) |
-| robots.txt | Fri Jan 01 2027 14:27:25 GMT+0000 (Coordinated Universal Time) |
-| skolaseberov-blog.xml | Fri Jan 01 2027 14:27:26 GMT+0000 (Coordinated Universal Time) |
-| skolaseberov-patecnipozdrav.xml | Fri Jan 01 2027 14:27:26 GMT+0000 (Coordinated Universal Time) |
+| kamenice-zpravodaj.xml | Sat Jan 02 2027 12:57:45 GMT+0000 (Coordinated Universal Time) |
+| robots.txt | Sat Jan 02 2027 12:57:42 GMT+0000 (Coordinated Universal Time) |
